@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Entre em contato para discutir projetos, ideias ou oportunidades."
+    />
+
+    <title>Contato | Portfólio de Engenheiro de Software</title>
+
+    <link rel="stylesheet" href="./css/style-global.css" />
+    <link rel="stylesheet" href="./css/style-contato.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-container">
+        <a href="index.html" class="logo">HitaluDev</a>
+        <nav class="nav-menu">
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html" class="active">Contato</a></li>
+          </ul>
+        </nav>
+        <button class="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-section">
+        <h2 class="section-titulo">Entre em Contato</h2>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" required />
+            <span class="error-message" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+            <span class="error-message" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="7"></textarea>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" class="btn btn-primary">Enviar Email</button>
+            <a
+              href="https://wa.me/5569993002747?text=Ol%C3%A1,%20eu%20gostaria%20de%20conversar%20sobre%20meu%20projeto%20web..."
+              target="_blank"
+              class="btn btn-whatsapp"
+            >
+              WhatsApp
+            </a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="social-links">
+        <a href="https://github.com/htldacosta" aria-label="GitHub">G</a>
+        <a href="https://www.linkedin.com/in/h-roberto-d-5109a828b/">in</a>
+      </div>
+      <p>Todos os direitos reservados &copy;</p>
+    </footer>
+
+    <script src="./js/menu-global.js"></script>
+    <script src="./js/contato.js"></script>
+  </body>
+</html>

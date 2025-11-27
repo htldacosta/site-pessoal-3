@@ -1,0 +1,118 @@
+/* ------------------------------------------ */
+/* ESTILOS dA PÁGINA DE PROJETOS         */
+/* ------------------------------------------ */
+
+.portfolio-section {
+  padding: 80px 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: var(--primary-text-color);
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: var(--primary-accent-color);
+  margin: 10px auto 0;
+}
+
+.portfolio-grid {
+  display: grid;
+  /* Começa com 1 coluna (mobile-first) */
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.portfolio-card {
+  background-color: var(--card-bg-color);
+  border-radius: 8px;
+  overflow: hidden; /* Garante que a imagem não vaze das bordas arredondadas */
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card-imagem-placeholder {
+  height: 250px;
+  background-color: #333;
+  background-size: cover;
+  background-position: center;
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover; /* Garante que a imagem cubra a área sem distorcer */
+}
+
+.card-content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Faz este container crescer para ocupar o espaço disponível */
+}
+
+.card-content h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: var(--primary-text-color);
+}
+
+.card-content p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #ccc;
+  flex-grow: 1; /* Empurra as tags e botões para o final do card */
+  margin-bottom: 20px;
+}
+
+.card-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tech-tag {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--primary-accent-color);
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: auto; /* Empurra os botões para o final do card */
+}
+
+/* AJUSTES DE RESPONSIVIDADE PARA O GRID DE PROJETOS */
+
+/* Tablets - 2 colunas */
+@media (min-width: 768px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktops - 3 colunas */
+@media (min-width: 1200px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
